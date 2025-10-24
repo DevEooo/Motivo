@@ -1,11 +1,11 @@
-import { Navigation } from "./components/Navigation";
-import { HeroSection } from "./components/HeroSection";
+import { Navigation } from "./components/Nav";
+import { HeroSection } from "./components/Hero";
 import { FeaturedCars } from "./components/FeaturedCars";
-import { HowItWorks } from "./components/HowItWorks";
+import { HowItWorks } from "./components/HIWPage";
 import { Features } from "./components/Features";
-import { AboutSection } from "./components/AboutSection";
+import { AboutSection } from "./components/About";
 import { Testimonials } from "./components/Testimonials";
-import { CTASection } from "./components/CTASection";
+import { CTASection } from "./components/CTA";
 import { Footer } from "./components/Footer";
 
 export default function App() {

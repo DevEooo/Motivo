@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Input } from "./ui/input";
 import { Badge } from "./ui/badge";
 import { Search, SlidersHorizontal } from "lucide-react";
-import { CarCard } from "./CarCard";
+import { CarCard } from "./Card";
 import { motion } from "motion/react";
 
 interface HomeScreenProps {

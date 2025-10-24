@@ -1,4 +1,4 @@
-import { CarCard } from "./CarCard";
+import { CarCard } from "./Card";
 import { motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import { Button } from "./ui/button";
